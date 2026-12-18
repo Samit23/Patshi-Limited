@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0gCnCZODSMxl5TXvE6PDfc0o1YsFQgh1uhgCa7oOyZM='; style-src 'sha256-kV5IVy9MbT2DnIix3X4DKAELu9cCCjO3HsYL+eRHH+M='; connect-src https://patshi-supplier-review.icygeranium4.chatgpt.site; base-uri 'none'; img-src data: blob:; object-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1HPAke08al5PPx9JJShToO60AgMHMSFzTqGAmyC8sSs='; style-src 'sha256-naVibgLAuk3/7BPcDSO7I3O8Kp5UxJGY+Q0PtZeBupU='; connect-src https://patshi-supplier-review.icygeranium4.chatgpt.site; base-uri 'none'; img-src data: blob:; object-src 'none'; form-action 'none'">
 <title>Patshi · Private review</title>
 <style>
 :root{--paper:#f8f6f1;--ink:#302520;--red:#702822;--gold:#995d14;--line:#e4dbd0;--sub:#645b54;--green:#23644b;--light:#fff5e0}
@@ -33,6 +33,49 @@ dialog::backdrop{background:#25120faf}body:has(dialog[open]){overflow:hidden}
 button:disabled{opacity:.62}label.check{font-size:.94rem}.chips .check{font-size:.9rem}
 @media(max-width:900px){.workspace{grid-template-columns:minmax(0,1fr)}#desk .hero{margin-bottom:16px}#desk .hero .right{gap:8px;margin:8px 0 0}#desk .hero button{font-size:.89rem;padding:10px}.box{border-radius:12px}}
 @media(max-width:435px){.bar img{width:100px}.bar .stamp{display:none}.chips .check{font-size:.85rem}#desk .hero .right{flex-direction:row-reverse}.box{padding:15px}#desk .hero button{padding:9px 10px}.pill{font-size:.81rem}#grants .entry .right .quiet{font-size:.84rem;padding:7px 9px}.filters{gap:6px}.filters .quiet{padding:6px 9px}}
+.protected{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overflow-wrap:anywhere}
+#gate .row{margin-top:12px}#gate .inputs{gap:16px}#gate input:not([type=checkbox]){font-size:1rem}
+#catalogue h1,#viewer h1{margin-top:7px;color:var(--red);font-size:clamp(2rem,4vw,3rem)}
+#chooseHelp{margin:12px 0 26px;max-width:700px}#catalogue .k,#viewer .k{margin:0}
+#gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.swatch{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:white;cursor:pointer}
+.swatch input[type=checkbox]{position:absolute;top:13px;right:13px;width:24px;height:24px;box-shadow:0 1px 6px #36231728}
+.swatch:focus-within{outline:3px solid var(--gold);outline-offset:4px}
+.swatch:has(input:checked){border-color:var(--red);box-shadow:0 0 0 2px var(--red);background:#fff6e8}
+.sample{width:100%;aspect-ratio:1;display:grid;place-items:center;background:#efe4d2}
+.sample canvas,.look canvas,.face canvas{display:block;width:100%;height:auto}
+.sampleTitle{display:block;padding:13px 16px 16px}.sampleTitle small{display:block;font-size:.83rem;font-weight:500;color:var(--sub);margin-bottom:5px}
+.sampleTitle strong{font:normal 1.64rem/1.12 Georgia,serif;color:var(--red)}
+.nofit{margin:20px 0 24px;padding:12px 0}
+#retryImages{margin-top:16px}
+.go{position:sticky;bottom:10px;z-index:1;background:white;box-shadow:0 2px 16px #4a291417;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.go strong{font-size:.95rem}.go button{min-height:48px;padding:9px 24px}
+#viewer .tool{gap:10px;justify-content:flex-start}#viewer .tool select{margin-right:auto}
+#viewer .tab{gap:6px}#viewer .tool button,#viewer .tool select{min-height:45px}
+#must{background:#f6ecd9;color:var(--red);margin:14px 0 20px;border-left:3px solid #af771d;padding:7px 15px;display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
+#must button{text-decoration:underline;text-underline-offset:3px;padding:3px 6px;border:0;background:transparent}
+.pair,.specgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:18px;margin-bottom:18px}
+.pair{align-items:start}.look,.labelProof,.info{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0}
+.look figcaption{padding:12px 15px;font-size:.92rem;color:var(--sub)}
+.labelProof,.info{padding:clamp(17px,2.3vw,28px)}.labelProof:focus{outline:2px solid var(--gold);outline-offset:2px}
+.labelProof h2{font:normal 1.87rem Georgia,serif;color:var(--red);margin-top:4px}
+.labelProof h3,.info h3{color:var(--red);font-size:1.14rem}
+.labelProof p:last-child,.info p:last-child{margin-bottom:0}
+.face{width:min(285px,100%);margin:21px 0 23px}
+.face.upright{width:92px;height:245px;margin:14px auto 18px;display:grid;place-content:center}
+.face.upright canvas{width:237px;transform:rotate(-90deg)}
+.specgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.info dl{margin:12px 0 0}.info dt{font-weight:650;margin:13px 0 2px}.info dd{margin:0;color:var(--sub)}
+.info button{margin:9px 0 0;display:block;width:100%;text-align:left}
+.turn{padding:13px 0;margin-top:6px;border-top:1px solid var(--line)}
+.labelProof,.specgrid{position:relative;overflow:hidden}
+.pattern{position:absolute;inset:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));grid-auto-rows:130px;align-items:center;overflow:hidden;pointer-events:none;color:#70282218;text-align:center;font:600 14px ui-monospace,monospace}
+.pattern span{transform:rotate(-19deg)}
+#hint{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;background:#4f211b;color:white;border-radius:9px;padding:12px 19px;z-index:10;pointer-events:none}
+@media(max-width:950px){#gallery{grid-template-columns:repeat(3,minmax(0,1fr))}#viewer .tool select{max-width:none}}
+@media(max-width:760px){#gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pair,.specgrid{grid-template-columns:minmax(0,1fr);gap:12px}.look{width:min(100%,490px);margin:auto}#viewer .tool{padding:10px}#viewer .tab{flex:1 1 100%}#viewer .tab button{flex:1 0 auto;padding:8px 10px}#viewer .tool select{font-size:1rem}.turn button{padding:8px 10px}#viewer .row .k{width:100%}}
+@media(max-width:540px){#gallery{gap:10px}.sampleTitle{padding:10px 10px 14px}.sampleTitle small{font-size:.76rem}.sampleTitle strong{font-size:1.3rem}.swatch input[type=checkbox]{top:7px;right:7px}.go{padding:10px;gap:7px;bottom:5px}.go button{padding:8px 12px;font-size:.88rem;flex:1 1 auto}.go strong{font-size:.84rem}#catalogue .row>.k{font-size:.7rem;max-width:62%}.turn{gap:3px}.turn button{font-size:.84rem}.turn .small{font-size:.81rem}}
+@media(max-width:355px){#gallery{grid-template-columns:minmax(0,1fr)}.go strong{width:100%;text-align:center}.turn button{padding:6px}}
 
 #end{margin:clamp(1rem,8vh,6rem) auto;max-width:620px;padding:clamp(24px,5vw,48px);border-top-color:#9b6219}
 #end .k{display:flex;align-items:center;gap:.85rem;margin-bottom:1rem}
@@ -55,14 +98,19 @@ button:disabled{opacity:.62}label.check{font-size:.94rem}.chips .check{font-size
 <div hidden role="alert" id="error"></div>
 <section id="load" class="notice caution"><span class="k">Patshi Limited</span><h1>Checking your invitation…</h1><p>Your review opens after you accept the terms.</p></section>
 <section id="gate" class="caution notice" hidden>
-<span class="k">Caution · Confidential material</span><h1>Intellectual property notice</h1><p id="who"></p>
-<ul class="terms"><li><b>Review for quotation only</b>Patshi Limited shares these designs only so you can assess manufacturing feasibility and provide a quotation. Access grants no licence to produce, sell, adapt or reuse them.</li>
-<li><b>Keep the designs confidential</b>Do not download, copy, print, screenshot, record, photograph or capture these pages with another device. Do not upload them to other services, forward them or show them to an unauthorised person.</li>
-<li><b>Get written permission first</b>Obtain written approval from Patshi before using a subcontractor, preparing samples, creating tooling or starting production. Report any unintended disclosure to your Patshi contact immediately.</li>
-<li><b>Personalised access and logging</b>Each page is watermarked. Patshi records the assigned contact, link openings, name, company, acceptance time, pages served and actions reported by this browser. The first browser to accept is linked to this invitation using a random local identifier. These events may alert the owner and lead to revoked access. No camera or microphone is used.</li></ul>
-<form id="sign"><label>Full name<input id="full" required minlength="2" maxlength="65" autocomplete="name" placeholder="Your full name"></label>
-<label class="check"><input type="checkbox" required id="agree"><span>I am authorised by my company and agree to the confidentiality and review conditions above.</span></label>
-<button class="primary" id="accept" disabled>Accept and view assigned styles</button></form><p class="small" id="termver"></p><button id="decline" class="quiet">Decline and exit</button></section>
+<span class="k">Step 1 of 3 &nbsp; / &nbsp; Confidential review</span>
+<h1 tabindex="-1" id="termsTitle">Intellectual property notice</h1><p id="who"></p>
+<ul class="terms"><li><b>For quotation only</b>Patshi Limited shares these designs so you can assess what you can make and submit a price. You have no permission to produce, sell, adapt or reuse them.</li>
+<li><b>Keep designs private</b>Do not save, copy, print, photograph, screenshot, record or share any part of this review. This includes using other devices or software. Keep your link private and report any disclosure to Patshi immediately.</li>
+<li><b>Wait for written approval</b>Get permission from Patshi before involving subcontractors, making samples, creating tooling or starting production.</li>
+<li><b>Personalised watermarks and activity records</b>Patshi records your details, acceptance time, link openings, product choices, pages served and commands the browser reports. Your first acceptance links this invitation to this browser. Patshi may receive alerts and revoke access. We do not use your camera or microphone.</li></ul>
+<form id="sign"><div class="inputs">
+<label>Full name<input id="full" required minlength="2" maxlength="65" autocomplete="name" placeholder="Your full name"></label>
+<label>Company<input id="firm" required minlength="2" maxlength="95" autocomplete="organization" placeholder="Company or factory name"></label>
+<label class="wide">Email address<input type="email" id="contact" required maxlength="150" autocomplete="email" spellcheck="false" placeholder="Use the email that received this link"></label></div>
+<label class="check"><input type="checkbox" required id="agree"><span>I represent this company and accept Patshi’s confidentiality and intellectual property conditions.</span></label>
+<button class="primary" id="accept" disabled>Accept and view products</button></form>
+<div class="row"><button id="decline" class="quiet">Decline and exit</button><span class="small" id="termver"></span></div></section>
 <section id="desk" hidden>
   <div class="row hero">
     <div><span class="k">Owner dashboard</span><h1>Supplier reviews</h1></div>
@@ -109,14 +157,29 @@ button:disabled{opacity:.62}label.check{font-size:.94rem}.chips .check{font-size
   <div id="toast" role="status" hidden></div>
 </section>
 
-<section id="viewer" hidden>
-<div class="tool row"><select aria-label="Style" id="pick"></select><div class="tab" id="tabs"><button data-part="0">Views</button><button data-part="1">Construction</button><button data-part="2">Print layout</button></div><div class="right"><button id="zoom">Zoom in</button><button id="close">End review</button></div></div>
-<p class="small viewnote" id="receipt"></p>
 <div role="status" id="hint" hidden></div>
-<div id="paper" class="paper locked"><p id="wait">Opening protected page…</p><canvas id="canvas" aria-label="Watermarked technical specification sheet"></canvas></div>
-<div class="row"><button id="prev">Previous page</button><span id="position" class="small"></span><button id="next">Next page</button></div>
-<p class="viewnote small">For quotation only. Confirm colours and dimensions on a physical sample. Send price, minimum quantity per colour, setup fee, sample fee and lead time to your Patshi contact. Exclude freight.</p>
+<section id="catalogue" class="protected" hidden>
+<div class="row"><span class="k">Step 2 of 3 &nbsp; / &nbsp; Product selection</span><button id="leave" class="quiet">End review</button></div>
+<h1 id="chooseTitle" tabindex="-1">Which products can you make?</h1>
+<p id="chooseHelp">Choose every product your team can make. Continuing shares your selection with Patshi. These images show design concepts. We’ll confirm the finish on a physical sample.</p>
+<form id="choice">
+<div id="gallery" role="group" aria-labelledby="chooseTitle" aria-describedby="chooseHelp"></div>
+<button id="retryImages" type="button" hidden>Reload missing previews</button><label class="check nofit"><input type="checkbox" id="none"><span>We can’t make any of these products.</span></label>
+<div class="go row"><strong id="chosenCount" role="status"></strong><button class="primary" id="continue" disabled>View selected details</button></div>
+</form>
 </section>
+<section id="viewer" class="protected" hidden>
+<div class="row"><span class="k">Step 3 of 3 &nbsp; / &nbsp; Production details</span><div class="right"><button id="edit" class="quiet">Edit selection</button><button id="close">End review</button></div></div>
+<h1 id="styleTitle" tabindex="-1">Product details</h1>
+<p class="small" id="receipt"></p>
+<div class="tool row"><select aria-label="Selected product" id="pick"></select><div class="tab" id="tabs" aria-label="Product information" role="group"><button data-part="-1">Guide</button><button data-part="0">Views</button><button data-part="1">Construction</button><button data-part="2">Print layout</button></div><button id="zoom" hidden>Zoom in</button></div>
+<p id="must"><b>Woven PATSHI label required on every unit.</b> <button type="button" class="quiet" id="labelLink">See placement</button></p>
+<div id="guide" hidden><p id="guideStatus" role="status">Opening product guide…</p><div id="instructions"></div></div>
+<div id="paper" class="paper locked" hidden><p id="wait" role="status">Opening protected page…</p><canvas id="canvas" role="img" aria-label="Watermarked technical specification sheet"></canvas></div>
+<div class="row turn"><button id="prev">Previous page</button><span id="position" class="small"></span><button id="next">Next page</button></div>
+<p class="viewnote small">Quote the factory price excluding shipping. Include the woven label and packing. Give the minimum quantity per colour, setup and sample fees, and lead time. Send the quotation to your Patshi contact.</p>
+</section>
+<section id="pause" hidden class="caution notice"><span class="k">Patshi Limited</span><h1>Review paused</h1><p>Keep the review private. Screenshots, recordings, printing and copies are prohibited.</p><button class="primary" id="resume">Resume review</button></section>
 <section id="end" class="notice caution" hidden><span class="k">Patshi Limited</span><h1 id="endtitle">Review closed</h1><p id="explain"></p><button id="again">Try again</button> <button type="button" hidden id="auth">Sign in as owner</button> <a href="?admin" id="openAdmin" hidden>Owner dashboard</a></section>
 </main>
 <script>(()=>{
@@ -125,84 +188,241 @@ const $=id=>document.getElementById(id),put=(i,s)=>$(i).textContent=s,show=(id,u
 let grantContext={},account,session,active,mode='load',generation=0,viewList=[],at=0,lastLog,stamp,rev,clock,timer,checking=false
 const dt=n=>new Date(n).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',year:'numeric',timeZoneName:'short'})
 function warn(msg){if($('composer')?.open){put('issue',msg);show('issue',Boolean(msg));return}put('error',msg);show('error',Boolean(msg))}
-function section(m){mode=m;for(let i of ['load','desk','gate','viewer','end']){if($(i))show(i,m===i)};warn('');window.scrollTo(0,0)}
+function section(m){mode=m;for(let i of ['load','desk','gate','catalogue','viewer','end']){if($(i))show(i,m===i)};warn('');window.scrollTo(0,0)}
 function shield(msg){
  generation++;$('canvas').width=1;$('canvas').height=1;$('paper').classList.add('locked');show('wait');put('wait',msg)
 }
 function end(s,t='Review closed'){
- clearInterval(clock);clearInterval(timer);shield('Closed');session=null;active=null;section('end');put('endtitle',t);put('explain',s);put('role','Private access')
+ clearReview();clearInterval(timer);section('end');put('endtitle',t);put('explain',s);put('role','Private access')
 }
 function el(tag,text,cls=''){let x=document.createElement(tag);x.className=cls;if(text!==undefined)x.textContent=text;return x}
 function handler(id,fn){
  const node=$(id),form=node.tagName==='FORM'
- node.addEventListener(form?'submit':'click',async e=>{e.preventDefault();warn('');let btn=form?node.querySelector('button:not([type=button])'):node;btn.disabled=true;try{await fn()}catch(err){warn(err.message)}finally{btn.disabled=false}})
+ node.addEventListener(form?'submit':'click',async e=>{e.preventDefault();warn('');let btn=form?node.querySelector('button:not([type=button])'):node;btn.disabled=true;try{await fn()}catch(err){warn(err.message);if(mode==='gate'||mode==='catalogue')$('error').scrollIntoView({block:'center'})}finally{btn.disabled=false}})
+}
+let paused=false, galleryRun=0, noticeTime=0, selected=[],pending=false
+const reviewing=()=>mode==='catalogue'||mode==='viewer'
+function clearReview(){
+ clearInterval(clock);galleryRun++;shield('Closed')
+ for(const id of ['instructions','gallery','pick'])$(id).replaceChildren()
+ $('sign').reset();put('styleTitle','Product details');put('receipt','');put('who','')
+ session=null;active=null;viewList=[];selected=[];paused=false;pending=false
+ show('pause',false);show('hint',false)
 }
 function gate(){
- section('gate');$('sign').reset();$('accept').disabled=true
- put('role',account.admin?'Owner preview':'Supplier review')
- put('who',account.admin?'Preview only. Accept below to check the pages. No supplier activity is recorded.':account.company+' · Until '+dt(account.until))
+ clearReview();section('gate');$('accept').disabled=true
+ put('role',account.admin?'Owner preview':'Confidential')
+ put('who',account.admin?'Preview only. No supplier activity is recorded.':account.company+' · Until '+dt(account.until))
+ $('firm').value=account.company||'Patshi Limited'
+ if(account.admin){$('full').value='Owner preview';$('contact').value=account.email}
  put('termver',account.terms)
  put('decline',account.admin?'Back to dashboard':'Decline and exit')
+ $('termsTitle').focus({preventScroll:true})
 }
 $('agree').onchange=()=>{$('accept').disabled=!$('agree').checked}
 handler('decline',()=>account.admin?owner():end('You declined the review conditions. The specifications remained closed.'))
 handler('sign',async()=>{
- if(!$('agree').checked||$('full').value.trim().length<2)throw Error('Please give your full name and accept the review terms.')
- active=account.admin?{styles:account.styles,ref:'PREVIEW'}:await call('accept',{terms:account.terms,ref:account.ref,name:$('full').value,agree:true})
- session=active.session;viewList=[];$('pick').replaceChildren()
- for(let [code,name] of active.styles){
-  $('pick').add(new Option(code+'   '+name,code))
-  for(let i=0;i<(code==='01A'?3:2);i++)viewList.push([code,i])
- }
- section('viewer');put('receipt',(account.company||'Patshi')+'   ·   '+active.ref+(active.until?'   ·   Expires '+dt(active.until):'   ·   Owner preview'))
- clearInterval(clock);if(!account.admin)clock=setInterval(verify,9000);await render(0)
+ const name=$('full').value.trim(),org=$('firm').value.trim(),email=$('contact').value.trim()
+ if(!$('agree').checked||name.length<2||org.length<2||!email)throw Error('Enter your full name, company and invitation email, then accept the terms.')
+ active=account.admin?{styles:account.styles,ref:'PREVIEW'}:await call('accept',{terms:account.terms,ref:account.ref,name,org,email,agree:true})
+ session=active.session;active.org=org
+ $('sign').reset();$('none').checked=false
+ clearInterval(clock);if(!account.admin)clock=setInterval(verify,9000)
+ catalogue()
 })
 async function verify(){
- if(mode!=='viewer'||account.admin||checking)return
+ if(!reviewing()||account.admin||checking)return
+ const ongoing=active
  if(Date.now()>active.until){end('This review has expired.');return}
  checking=true
- try{await call('status')}catch(e){if(mode==='viewer')end(e.message)}finally{checking=false}
+ try{await call('status')}catch(e){if(reviewing()&&active===ongoing)end(e.message)}finally{checking=false}
 }
-async function render(n){
- if(mode!=='viewer'||n<0||n>=viewList.length)return
- at=n;shield('Opening protected page…');let version=generation
- const [code,part]=viewList[n];$('pick').value=code
- document.querySelectorAll('[data-part]').forEach(b=>{b.hidden=b.dataset.part==='2'&&code!=='01A';b.classList.toggle('active',Number(b.dataset.part)===part)})
+async function paint(node,blob){
+ const bmp=await createImageBitmap(blob)
+ node.width=bmp.width;node.height=bmp.height;node.getContext('2d').drawImage(bmp,0,0);bmp.close()
+}
+function canvas(alt){
+ const cv=el('canvas');cv.setAttribute('role','img');cv.setAttribute('aria-label',alt);return cv
+}
+function tally(){
+ const count=selected.length,none=$('none').checked
+ put('chosenCount',none?'No matching products':count+' of '+active.styles.length+' selected')
+ put('continue',none?'Send response':'View selected details')
+ $('continue').disabled=pending||(!none&&!count)
+}
+function catalogue(){
+ section('catalogue');shield('Closed');$('instructions').replaceChildren()
+ const run=++galleryRun
+ const gallery=$('gallery');gallery.replaceChildren()
+ const jobs=[]
+ for(const [product,title,type] of active.styles){
+  const box=el('label',undefined,'swatch'),check=el('input'),pic=el('div',undefined,'sample')
+  check.type='checkbox';check.value=product;check.checked=selected.includes(product)
+  check.onchange=()=>{
+   $('none').checked=false
+   selected=[...gallery.querySelectorAll('input:checked')].map(i=>i.value);tally()
+  }
+  const name=el('span',undefined,'sampleTitle')
+  name.append(el('small',product+'  /  '+type),el('strong',title))
+  pic.append(el('span','Loading preview…','small'))
+  box.append(check,pic,name);gallery.append(box)
+  jobs.push(async()=>{
+   try{
+    const img=canvas(title+' concept preview')
+    await paint(img,await call('sample',{code:product}))
+    if(run===galleryRun)pic.replaceChildren(img)
+   }catch{
+    if(run===galleryRun){pic.replaceChildren(el('span','Preview unavailable','small'));show('retryImages')}
+   }
+  })
+ }
+ show('retryImages',false)
+ async function nextImage(){while(jobs.length&&run===galleryRun)await jobs.shift()()}
+ for(let n=0;n<3;n++)nextImage()
+ tally();$('chooseTitle').focus({preventScroll:true});if(document.hidden)pauseReview()
+}
+$('retryImages').onclick=catalogue
+$('none').onchange=()=>{
+ if($('none').checked){selected=[];$('gallery').querySelectorAll('input').forEach(i=>i.checked=false)}
+ tally()
+}
+handler('choice',async()=>{
+ if(pending||paused||!reviewing()||(!selected.length&&!$('none').checked))return
+ const prior=active
+ pending=true;tally()
+ $('choice').inert=true
+ try{
+  const r=await call('select',{codes:selected,none:$('none').checked})
+  if(prior!==active||mode!=='catalogue')return
+  if(!r.codes.length){await leave('Thank you. Patshi has received your response that none of these products are a fit.');return}
+  selected=r.codes;galleryRun++;$('gallery').replaceChildren()
+  viewList=[];$('pick').replaceChildren()
+  for(let [c,name] of active.styles.filter(([c])=>selected.includes(c))){
+   $('pick').add(new Option(c+'   '+name,c))
+   for(let i=-1;i<(c==='01A'?3:2);i++)viewList.push([c,i])
+  }
+  section('viewer');put('receipt',active.org+'  ·  '+active.ref+(active.until?'  ·  Expires '+dt(active.until):'  ·  Owner preview'))
+  if(paused||document.hidden){at=0;pauseReview();return}
+  await render(0)
+ }finally{$('choice').inert=false;pending=false;if(active)tally()}
+})
+$('edit').onclick=catalogue
+function group(title,values){
+ const box=el('section',undefined,'info');box.append(el('h3',title))
+ const items=el('dl')
+ for(const [key,value] of values)items.append(el('dt',key),el('dd',value))
+ box.append(items);return box
+}
+function addStamps(node){
+ const layer=el('div',undefined,'pattern');layer.setAttribute('aria-hidden','true')
+ for(let i=0;i<48;i++)layer.append(el('span','PATSHI  /  '+active.ref))
+ node.append(layer)
+}
+function instructions(d,img,plate){
+ const head=el('div',undefined,'pair')
+ const look=el('figure',undefined,'look')
+ look.append(img,el('figcaption','Concept reference  ·  '+d.type+'  ·  '+d.colours[0][0]))
+ const label=el('section',undefined,'labelProof')
+ label.id='proof';label.tabIndex=-1
+ const art=el('div',undefined,'face'+(d.code==='02A'?' upright':''))
+ art.append(plate)
+ label.append(el('span','Required on every unit','k'),el('h2','Woven PATSHI label'),art,
+  el('h3',d.labelsize+'  ·  '+d.loc),el('p',d.labelbody),
+  el('p','Use '+(d.code==='04A'?'cream on dark burgundy':'burgundy on cream')+'. Lettering '+d.face[0]+' · Ground '+d.face[1]+'.'),
+  el('p','Measurements cover the visible face only. Allow extra material for folds and sewing. Keep the artwork and spacing identical on both colours. Include sewing in the unit price.','small'),
+  el('p','After written authorisation, submit a physical weave proof and a close-up showing placement with a ruler. Wait for approval before bulk production.','small'))
+ head.append(look,label)
+ const body=el('div',undefined,'specgrid')
+ const dims=group('Finished measurements',[['Size in mm · '+d.axis,d.metric+' mm · '+d.basis],...d.measures])
+ dims.append(el('p','* Proposed measurement or detail. Confirm on the prototype.','small'))
+ const build=group('How to make it',d.parts)
+ const finish=group('Materials and finish',[['Materials',d.material],['Stitching',d.stitch],['Construction notes',d.note]])
+ const colours=group('Colour references',d.colours.map(([name,main,accent],i)=>[(i?'C2 · Swatch':'C1 · Sample')+' · '+name,'Main '+main+'  /  '+d.accent+' '+accent]))
+ colours.append(el('p',d.zone),el('p','Use the codes as screen references. Submit physical swatches for colour approval.','small'))
+ const checks=group('Sample checks and packing',[['Quality checks',d.check],['Report to Patshi',d.check2],['Packing',d.pack]])
+ const reference=el('section',undefined,'info')
+ reference.append(el('h3','Technical sheets'),el('p','Check the drawings against the written measurements. Confirm fit and tolerances before production.'))
+ for(const [i,text] of ['Views and dimensions','Assembly and finish','Print placement'].entries()){
+  if(i===2&&d.code!=='01A')continue
+  const b=el('button',text+' →');b.type='button';b.onclick=()=>openPart(d.code,i);reference.append(b)
+ }
+ body.append(dims,build,finish,colours,checks,reference)
+ addStamps(body);addStamps(label)
+ $('instructions').replaceChildren(head,body)
+}
+function openPart(product,part,locate=false){return render(viewList.findIndex(t=>t[0]===product&&t[1]===part),locate)}
+async function render(n,locate=false){
+ if(mode!=='viewer'||paused||n<0||n>=viewList.length)return
+ at=n;shield('Opening protected page…');const version=generation, [product,part]=viewList[n],isGuide=part===-1
+ $('pick').value=product
+ const title=active.styles.find(s=>s[0]===product)[1]
+ put('styleTitle',title)
+ $('instructions').replaceChildren()
+ document.querySelectorAll('[data-part]').forEach(b=>{b.hidden=b.dataset.part==='2'&&product!=='01A';b.classList.toggle('active',Number(b.dataset.part)===part);b.setAttribute('aria-pressed',Number(b.dataset.part)===part?'true':'false')})
  $('prev').disabled=n===0;$('next').disabled=n===viewList.length-1
  put('position',(n+1)+' of '+viewList.length)
+ show('guide',isGuide);show('guideStatus',isGuide);show('paper',!isGuide);show('zoom',!isGuide)
+ window.scrollTo(0,0);$('styleTitle').focus({preventScroll:true})
+ const fresh=()=>version===generation&&mode==='viewer'&&!paused&&!document.hidden
  try{
-  const blob=await call('page',{code,part});const bmp=await createImageBitmap(blob)
-  if(version!==generation||document.hidden||mode!=='viewer'){bmp.close();return}
-  let cv=$('canvas');cv.width=bmp.width;cv.height=bmp.height;cv.getContext('2d').drawImage(bmp,0,0);bmp.close()
-  $('paper').classList.remove('locked');$('paper').scrollLeft=0;show('wait',false);window.scrollTo(0,0)
+  if(isGuide){
+   const img=canvas(title+' product reference'),plate=canvas('PATSHI woven label artwork for '+title)
+   const [d]=await Promise.all([call('details',{code:product}),call('sample',{code:product}).then(blob=>paint(img,blob)),call('plate',{code:product}).then(blob=>paint(plate,blob))])
+   if(!fresh())return
+   instructions(d,img,plate);show('guideStatus',false)
+   if(locate){const proof=document.getElementById('proof');proof.focus();proof.scrollIntoView({block:'start'})}
+  }else{
+   const blob=await call('page',{code:product,part});const bmp=await createImageBitmap(blob)
+   if(!fresh()){bmp.close();return}
+   const cv=$('canvas');cv.width=bmp.width;cv.height=bmp.height;cv.getContext('2d').drawImage(bmp,0,0);bmp.close()
+   cv.setAttribute('aria-label',title+' · '+['Views and dimensions','Construction and assembly','Print layout'][part])
+   $('paper').classList.remove('locked');$('paper').scrollLeft=0;show('wait',false)
+  }
  }catch(e){if(version===generation)end(e.message,'Review paused')}
 }
-$('pick').onchange=()=>render(viewList.findIndex(t=>t[0]===$('pick').value))
-document.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>render(viewList.findIndex(t=>t[0]===$('pick').value&&t[1]===Number(b.dataset.part))))
+$('pick').onchange=()=>openPart($('pick').value,-1)
+$('labelLink').onclick=()=>{if(document.getElementById('proof')){document.getElementById('proof').focus();document.getElementById('proof').scrollIntoView({block:'start'})}else openPart($('pick').value,-1,true)}
+document.querySelectorAll('[data-part]').forEach(b=>b.onclick=()=>openPart($('pick').value,Number(b.dataset.part)))
 $('next').onclick=()=>render(at+1);$('prev').onclick=()=>render(at-1)
 $('zoom').onclick=()=>put('zoom',$('paper').classList.toggle('zoom')?'Fit page':'Zoom in')
-handler('close',async()=>{if(account.admin){shield('Closed');await owner();return}
- let s=call('close');end('Thank you. Send your quotation to your Patshi contact.');await s.catch(()=>{})})
+async function leave(message){
+ if(account.admin){clearReview();await owner();return}
+ const closing=call('close');end(message||'Thank you. Send your quotation to your Patshi contact.')
+ await closing.catch(()=>{})
+}
+handler('close',()=>leave());handler('leave',()=>leave())
 $('again').onclick=()=>start()
-let noticeTime=0
+function pauseReview(){
+ if(!reviewing())return
+ paused=true;shield('Paused');galleryRun++;$('gallery').replaceChildren();$('instructions').replaceChildren()
+ show(mode,false);show('pause');$('resume').focus()
+}
+handler('resume',async()=>{
+ if(!paused||!active||document.hidden)return
+ try{if(!account.admin)await call('status')}catch(e){end(e.message);return}
+ if(!active||!reviewing()||document.hidden)return
+ paused=false;show('pause',false);show(mode)
+ if(mode==='viewer')await render(at);else catalogue()
+})
 function signal(what,e){
- if(mode!=='viewer')return
+ if(!reviewing())return
  e?.preventDefault()
+ if(['Screen capture shortcut','Print shortcut','Print dialog'].includes(what))pauseReview()
  put('hint','Confidential review. Saving, copying, printing and recording are prohibited.');show('hint')
  setTimeout(()=>show('hint',false),4500)
- if(!account.admin&&Date.now()-noticeTime>1000){noticeTime=Date.now();call('notice',{what,code:viewList[at][0]}).catch(()=>{})}
+ if(!account.admin&&Date.now()-noticeTime>1000){noticeTime=Date.now();call('notice',{what,code:mode==='viewer'?viewList[at]?.[0]:undefined}).catch(()=>{})}
 }
-for(let [k,n] of Object.entries({contextmenu:'Context menu',copy:'Copy command',dragstart:'Drag attempt'}))$('paper').addEventListener(k,e=>signal(n,e))
+for(let [k,n] of Object.entries({contextmenu:'Context menu',copy:'Copy command',dragstart:'Drag attempt'}))document.addEventListener(k,e=>signal(n,e))
 window.addEventListener('keydown',e=>{
- if(mode!=='viewer')return
- let k=e.key.toLowerCase(),cmd=e.metaKey||e.ctrlKey
- if(k==='printscreen'||(e.metaKey&&e.shiftKey&&['3','4','5'].includes(k))||(e.metaKey&&e.shiftKey&&k==='s'))signal('Screen capture shortcut',e)
+ if(!reviewing())return
+ const k=e.key.toLowerCase(),cmd=e.metaKey||e.ctrlKey
+ if(k==='printscreen'||(e.metaKey&&e.shiftKey&&['3','4','5','s','r'].includes(k))||(e.metaKey&&e.altKey&&k==='r'))signal('Screen capture shortcut',e)
  else if(cmd&&['s','p','c'].includes(k))signal(({s:'Save shortcut',p:'Print shortcut',c:'Copy command'})[k],e)
 })
 window.addEventListener('keyup',e=>{if(e.key==='PrintScreen')signal('Screen capture shortcut',e)})
 window.addEventListener('beforeprint',()=>signal('Print dialog'))
-document.addEventListener('visibilitychange',()=>{if(mode==='viewer'){if(document.hidden)shield('Paused');else render(at)}else if(mode==='desk'&&!document.hidden)sync()})
-window.addEventListener('pagehide',()=>{if(mode==='viewer')shield('Closed')})
+document.addEventListener('visibilitychange',()=>{if(reviewing()&&document.hidden)pauseReview();else if(mode==='desk'&&!document.hidden)sync()})
+window.addEventListener('pagehide',()=>{if(reviewing())pauseReview()})
 window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
 
 function checked(){return Array.from($('choices').querySelectorAll('input:checked')).map(x=>x.value)}
@@ -401,7 +621,7 @@ async function call(action,more={}){
    const info=await r.json().catch(()=>null)
    throw Error(info?.error||'The invitation could not be verified.')
  }
- if(action==='page'){
+ if(['page','sample','plate'].includes(action)){
    if(r.headers.get('content-type')!=='image/png')throw Error('The page could not be opened.')
    return r.blob()
  }
